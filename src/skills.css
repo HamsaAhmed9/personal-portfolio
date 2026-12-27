@@ -1,0 +1,111 @@
+.skills_title{
+    text-align: center;
+}
+.skills_sec{
+    width:100%;
+    min-height:100vh;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    background-color: rgb(30, 5, 53);
+    color:#fff;
+}
+.skills_sec section{
+    width: 90%;
+    margin: auto;
+}
+.skills_sec section h2{
+    font-size: 45px;
+    text-transform: capitalize;
+}
+.skills_line{
+    width: 100px;
+    height: 4px;
+    background-image: linear-gradient(to right,rgb(109, 0, 128),rgb(33, 130, 165));
+    margin: auto;
+}
+.skills_sec .skills_title p:first-child{
+    text-transform: uppercase;
+    background-image: linear-gradient(to bottom right,purple,#a766ee,rgb(106, 194, 232));
+    background-clip: text;
+    color:transparent;
+    font-size: 22px;
+}
+.skills_sec .skills_title p:last-child{
+    color: rgb(172, 164, 164);
+}
+
+.rate{
+    width:100px;
+    height:100px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+}
+.skills_slider{
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}
+.skills_slider i {
+    cursor: pointer; 
+    font-size: 22px;
+    border:1px solid rgb(102, 98, 98);
+    border-radius: 50%;
+    padding: 10px;
+}
+.skill_circle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    animation: skillSlide 0.5s ;
+}
+
+@keyframes skillSlide {
+    from {
+        opacity: 0;
+        transform: translateX(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+.inner_rate{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: rgb(30, 5, 53);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;}
+.skills_scroll {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    margin-top: 20px;
+}
+
+.skill_dot {
+    width: 8px;
+    height: 8px;
+    padding: 0;
+    border: none;
+    border-radius: 20px;
+    background-color: gray;
+    cursor: pointer;
+    transition:0.3s;
+}
+
+.skill_dot.active {
+    width: 24px;
+    background-color: #7c22ac;
+}
+.skills_slider i:hover{
+    border-color: #a766ee;
+}

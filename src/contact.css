@@ -1,0 +1,119 @@
+*{
+    box-sizing: border-box;
+}
+.contact_sec{
+    width: 100%;
+    background-color: rgb(51, 9, 91);
+    color:#fff;
+    overflow: hidden;
+    border-top: 1px solid rgb(144, 105, 158);
+    border-bottom: 2px solid #c7b9b9;
+}
+.contact_sec section{
+    width:80%;
+    margin:auto;
+    padding-top: 100px;
+}
+.contactBody{
+    margin-top: 100px;
+    display: flex;
+    gap:40px;
+    margin-bottom: 70px;
+    
+}
+@media(max-width:1024px){
+    .contactBody{
+        flex-direction: column;
+    }
+
+}
+.bodyLeft{
+    border-radius:20px ;
+    background-image: linear-gradient(to right bottom,rgb(102, 41, 149),rgb(44, 44, 145));
+    border:2px solid rgb(89, 37, 128);
+    padding: 30px;
+}
+.bodyLeft h2{
+    font-size: 30px;
+}
+.bodyLeft i{
+    font-size: 60px;
+    color:#6d62d2;
+}
+.bodyLeft p{
+    color: rgb(177, 162, 162);
+}
+.bodyLeft .location{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.bodyLeft i.icon1{
+    font-size: 24px;
+    color:rgb(33, 169, 219);
+}
+.bodyLeft .next_icon{
+    text-transform: capitalize;
+    margin-left: 20px;
+}
+.bodyLeft .next_icon p:first-child{
+    margin-bottom: 0;
+       
+}
+.bodyLeft .next_icon p:last-child{
+    margin-top: 0;
+    color:#fff;
+}
+.next_icon .email_p{
+    text-transform: lowercase;
+}
+.bodyRight{
+    border:2px solid #ded5d5;
+    border-radius:20px ;
+    background-color: rgb(61, 11, 108);
+    padding: 30px;
+}
+.bodyRight h2{
+    font-size: 20px;
+    text-transform: none;
+}
+.bodyRight input,textarea{
+    
+    height:50px;
+    border-radius: 15px;
+    padding-left: 10px;
+    margin-top:20px;
+    margin-right:10px;
+    background-color: #320d4e;
+    outline: 0;
+    border:1px solid rgb(177, 173, 173);
+    color:#fff;
+}
+.bodyRight input:focus,textarea:focus{
+    border-color: #ad5cea;
+
+}
+.bodyRight input[type='text'],input[type='tel'],input[type='email']{
+    width:48%;
+}
+.bodyRight textarea{
+    width: 99%;
+    height:100px;
+    padding:10px;
+    
+}
+.bodyRight button{
+    width:99%;
+    height:50px;
+    border-radius: 15px;
+    text-transform: capitalize;
+    font-size: 18px;
+    background-image: linear-gradient(to bottom right,#6747dc,#2a2aa4);
+    border:none;
+    margin-top: 25px;
+    color:#fff;
+    cursor: pointer;
+}
+.bodyRight button:hover{
+    background-image: linear-gradient(to bottom right,rgb(100, 0, 128));
+}
