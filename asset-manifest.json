@@ -1,0 +1,29 @@
+{
+  "files": {
+    "main.css": "/personal-portfolio/static/css/main.377e3d35.css",
+    "main.js": "/personal-portfolio/static/js/main.ef5057a5.js",
+    "static/js/453.5e0b95cc.chunk.js": "/personal-portfolio/static/js/453.5e0b95cc.chunk.js",
+    "static/media/pro2.png": "/personal-portfolio/static/media/pro2.85b97600a8eb7adde8f2.png",
+    "static/media/pro1.png": "/personal-portfolio/static/media/pro1.8f5de484129668662078.png",
+    "static/media/pro4.png": "/personal-portfolio/static/media/pro4.ee1ad380fa5463af849b.png",
+    "static/media/fa-solid-900.ttf": "/personal-portfolio/static/media/fa-solid-900.2582b0e4bcf85eceead0.ttf",
+    "static/media/pro5.png": "/personal-portfolio/static/media/pro5.5e2525841cb8fb191e3f.png",
+    "static/media/pro3.png": "/personal-portfolio/static/media/pro3.2b4b061e741733f12e00.png",
+    "static/media/fa-brands-400.ttf": "/personal-portfolio/static/media/fa-brands-400.1815e00441357e01619e.ttf",
+    "static/media/fa-solid-900.woff2": "/personal-portfolio/static/media/fa-solid-900.2463b90d9a316e4e5294.woff2",
+    "static/media/fa-brands-400.woff2": "/personal-portfolio/static/media/fa-brands-400.c210719e60948b211a12.woff2",
+    "static/media/fa-regular-400.ttf": "/personal-portfolio/static/media/fa-regular-400.914997e1bdfc990d0897.ttf",
+    "static/media/hero.jpg": "/personal-portfolio/static/media/hero.0db680a2d78ba42fc926.jpg",
+    "static/media/fa-regular-400.woff2": "/personal-portfolio/static/media/fa-regular-400.89999bdf5d835c012025.woff2",
+    "static/media/fa-v4compatibility.ttf": "/personal-portfolio/static/media/fa-v4compatibility.da94ef451f4969af06e6.ttf",
+    "static/media/fa-v4compatibility.woff2": "/personal-portfolio/static/media/fa-v4compatibility.ea8f94e1d22e0d35ccd4.woff2",
+    "index.html": "/personal-portfolio/index.html",
+    "main.377e3d35.css.map": "/personal-portfolio/static/css/main.377e3d35.css.map",
+    "main.ef5057a5.js.map": "/personal-portfolio/static/js/main.ef5057a5.js.map",
+    "453.5e0b95cc.chunk.js.map": "/personal-portfolio/static/js/453.5e0b95cc.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.377e3d35.css",
+    "static/js/main.ef5057a5.js"
+  ]
+}
